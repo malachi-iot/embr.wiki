@@ -46,3 +46,8 @@ Queries the size of the current buffer
 `size_type total_size() const`
 
 Queries the size of the entire netbuf, ultimately the same as totaling every `size()` call for each chained buffer
+
+## Earlier versions
+
+Prototype versions of netbuf also included a `pos` index in which a position within the current netbuf was tracked.  This duty has been moved out to classes like NetBufReader/NetBufWriter and streambuf wrappers
+
