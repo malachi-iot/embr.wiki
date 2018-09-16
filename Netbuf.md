@@ -47,6 +47,10 @@ Queries the size of the current buffer
 
 Queries the size of the entire netbuf, ultimately the same as totaling every `size()` call for each chained buffer
 
+`shrink(size_type to_size)` (experimental)
+
+This experimental call mirrors what PBUF shrink does - specifically it reduces the memory allocation of the netbuf to precisely `to_size`.  This includes, if necessary, iterating over any chain of buffers and potentially deallocating trailing ones completely.
+
 ## Earlier versions
 
 Prototype versions of netbuf also included a `pos` index in which a position within the current netbuf was tracked.  This duty has been moved out to classes like NetBufReader/NetBufWriter and streambuf wrappers
