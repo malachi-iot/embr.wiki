@@ -60,3 +60,13 @@ Prototype versions of netbuf also included a `pos` index in which a position wit
 The tracking of `pos` also necessitated the notions of `unprocessed` and `processed` calls which made the `pos` + `data()` interact
 
 Lastly, an `advance` mechanism existed to move that `pos` forward
+
+## Current state of things
+
+Unfortunately, there are 3 different buffer mechanisms to content with:
+
+1.  Legacy/earlier netbufs
+2.  New-style netbufs
+3.  streambuf 
+
+For the transition from 1 to 2, `internal::NetBufWrapper` appears to wrap up a new-style to operate as a legacy netbuf.  Not so bad, but the name could be more clear
