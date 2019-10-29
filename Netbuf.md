@@ -14,6 +14,8 @@ One `netbuf` is comprised of a `chain` of many buffers.  TBD what each buffer is
 
 ## API calls
 
+Referred to as *netbuf mk2*
+
 Since C++ `concepts` are still relatively new, it's important to specify the calling surface:
 
 `bool next()`
@@ -54,6 +56,8 @@ This experimental call mirrors what PBUF shrink does - specifically it reduces t
 This is useful for protocols like CoAP who derive the message size by the size of the buffer itself
 
 ## Earlier versions
+
+Referred to as *netbuf mk1*
 
 Prototype versions of netbuf also included a `pos` index in which a position within the current netbuf was tracked.  This duty has been moved out to classes like NetBufReader/NetBufWriter and streambuf wrappers
 
