@@ -57,3 +57,5 @@ This is useful for protocols like CoAP who derive the message size by the size o
 
 Prototype versions of netbuf also included a `pos` index in which a position within the current netbuf was tracked.  This duty has been moved out to classes like NetBufReader/NetBufWriter and streambuf wrappers
 
+The tracking of `pos` also necessitated the notions of `unprocessed` and `processed` calls which made the `pos` + `data()` interact
+
