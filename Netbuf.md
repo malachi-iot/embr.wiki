@@ -59,3 +59,4 @@ Prototype versions of netbuf also included a `pos` index in which a position wit
 
 The tracking of `pos` also necessitated the notions of `unprocessed` and `processed` calls which made the `pos` + `data()` interact
 
+Lastly, an `advance` mechanism existed to move that `pos` forward
