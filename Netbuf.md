@@ -26,12 +26,9 @@ Moves to next already-allocated buffer in netbuf chain, if one is available.  Re
 
 Attempts to allocate a new buffer in the next position, sizing by the specified `by_amount`
 
-`uint8_t* data()`
-`const uint8_t* data() const`
+`void* data()`
 
 Acquire pointer to current buffer in netbuf chain
-
-NOTE:  It is expected this will become a void* at some point
 
 `void reset()`
 
