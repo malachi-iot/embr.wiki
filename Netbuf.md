@@ -40,11 +40,11 @@ Queries whether this is the last allocated chain buffer in the netbuf
 
 `size_type size() const`
 
-Queries the size of the current buffer
+Returns the size in bytes of the current buffer
 
 `size_type total_size() const`
 
-Queries the size of the entire netbuf, ultimately the same as totaling every `size()` call for each chained buffer
+Returnsthe size in bytes of the entire netbuf, ultimately the same as totaling every `size()` call for each chained buffer
 
 `shrink(size_type to_size)` (optional and experimental)
 
