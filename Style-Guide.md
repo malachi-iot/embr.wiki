@@ -1,3 +1,7 @@
+> The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", 
+"SHOULD", "SHOULD NOT", "RECOMMENDED",  "MAY", and "OPTIONAL" in this
+document are to be interpreted as described in RFC 2119.
+
 Document v0.1
 
 # 1. Scope & Overview
@@ -5,6 +9,15 @@ Document v0.1
 # 2. Guidelines
 
 ## 2.1. Returns, spaces and curly braces
+
+Tab character MUST NOT be used, except within quoted strings or characters.
+
+Indent unit (i.e. tab size) of 4 characters is REQUIRED
+
+Curly brace SHOULD appear on next line.  Exceptions include:
+
+* Scenario where opening and close curly brace comfortably fit on one line
+* Namespace curly braces MUST appear on the same line
 
 ## 2.2. Capitalization
 
@@ -75,7 +88,7 @@ namespace my_namespace { namespace inner {
 
 ### 2.2.2. Extended
 
-These guidelines apply to library conventions directly interacting with and reflecting 3rd parties code, such as wrapper code.
+These guidelines modify 2.2.1. to accommodate 3rd party code, such as wrapper code.
 
 # Terminology
 
